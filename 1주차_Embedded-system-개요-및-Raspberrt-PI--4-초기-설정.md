@@ -47,7 +47,7 @@
 
 ## 2. Raspberry Pi 4 하드웨어 및 OS
 
-<img width="583" height="340" alt="image" src="https://github.com/user-attachments/assets/51306e26-7591-4069-8cc1-1ea267d4a1f1" />
+<img width="583" height="340" alt="스크린샷 2026-09-10 오전 9 52 24" src="https://github.com/user-attachments/assets/2433ae4e-6e5c-4366-a955-2606d8829bbb" />
 
 ### 2.1 Raspberry Pi의 특징과 역할
 Raspberry Pi는 범용성과 전용성의 연결점 역할을 하는 단일 보드 컴퓨터(SBC)임.
@@ -74,8 +74,10 @@ Raspberry Pi는 범용성과 전용성의 연결점 역할을 하는 단일 보�
 > * **대비책:** 장시간 무거운 연산(AI 추론 등) 시 방열판(Heatsink)과 쿨링팬 부착이 필수적임.
 
 ### 2.3 운영체제 (OS) 선택
-사용 목적에 따라 적절한 OS 환경을 선택해야 함.
+사용 목적에 따라 적절한 OS 환경을 선택해야 함.    
 
+<img width="634" height="242" alt="스크린샷 2026-09-10 오전 9 53 08" src="https://github.com/user-attachments/assets/b46fb1cd-be91-44c6-b21c-cb2eb4cf973a" />    
+   
 | 구분 | Raspberry Pi OS Desktop | Raspberry Pi OS Lite |
 | :--- | :--- | :--- |
 | **인터페이스** | GUI (그래픽 인터페이스) 지원[cite: 1] | CLI (명령줄 인터페이스) 전용 |
@@ -104,7 +106,7 @@ OS를 microSD 카드에 기록할 때 고급 설정 기능을 통해 초기 환�
 
 ## 4. GPIO 기초 및 안전 수칙
 
-[이미지 삽입: 40핀 GPIO 헤더 핀맵 및 안전한 회로 연결 예시도]
+<img width="290" height="400" alt="스크린샷 2026-09-10 오전 9 56 44" src="https://github.com/user-attachments/assets/520be8a0-5cf9-4cab-98dd-e26c1dfd6684" />
 
 Raspberry Pi의 40핀 GPIO(General Purpose Input/Output)를 다룰 때는 보드 손상을 방지하기 위해 다음 **6가지 안전 원칙**을 반드시 준수해야 함.
 
@@ -115,13 +117,15 @@ Raspberry Pi의 40핀 GPIO(General Purpose Input/Output)를 다룰 때는 보드
 5. **물리적 파손 주의:** 보드는 가장자리를 잡고 다루며, GPIO 핀과 커넥터에 무리한 힘을 가하지 않음.
 6. **안전한 전원 분리:** microSD 기록 중 전원을 차단하지 않으며, 소프트웨어 종료 과정(shutdown) 완료 후 전원 어댑터를 분리함.
 
-> **[추가 학습 정보] GPIO 제어 및 통신 심화**
+> **GPIO 제어 및 통신**
 > **1) GPIO 입력의 필수 개념: 플로팅(Floating)과 풀업/풀다운 저항**
+> <img width="716" height="348" alt="image" src="https://github.com/user-attachments/assets/259ee22a-a6fc-435f-aac4-a6c35d470775" />
+>
 > * **플로팅 현상:** 핀이 전원(HIGH)이나 그라운드(LOW) 어디에도 연결되지 않아 주변 노이즈로 인해 입력 값이 요동치는 불안정한 상태임.
 > * **풀업/풀다운 저항:** 특정 핀의 기본 상태를 HIGH(풀업) 또는 LOW(풀다운)로 명확히 고정하여 플로팅을 방지하는 회로 기법임.
 > 
 > 
-<img width="716" height="348" alt="image" src="https://github.com/user-attachments/assets/259ee22a-a6fc-435f-aac4-a6c35d470775" />
+
   
   
 
