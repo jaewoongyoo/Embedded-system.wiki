@@ -120,7 +120,6 @@ Cloud는 대규모 학습과 통합 분석에 적합하고, Edge는 현장의 �
 
 따라서 이들은 경쟁 관계라기보다 업무 특성에 따라 서로 다른 역할을 담당하는 구조로 이해할 수 있다.
 
-<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/9708cd40-73fa-4a9e-abb5-47136d879d25" />
 
 ---
 
