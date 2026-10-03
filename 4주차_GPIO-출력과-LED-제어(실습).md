@@ -63,6 +63,9 @@ PWM 밝기 제어
 
 ## 2.2 GPIO HIGH / LOW
 
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/cb4ac2fe-fb35-45f0-b693-ea318d645cdd" />
+
+
 Raspberry Pi GPIO는 **3.3V 논리**를 사용한다.
 
 | 상태 | 의미 | 출력 전압 | LED |
@@ -94,13 +97,14 @@ GPIO17 LOW
 
 > **주의:** GPIO 핀에 5V를 직접 연결하지 않는다.
 
-> 📷 **이미지 삽입:** 강의자료의 HIGH / LOW 비교 그림
-
 ---
 
 # 3. GPIO17 핀 확인
 
 이번 실습에서는 **BCM GPIO17**을 사용하였다.
+
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/f256c903-0879-4ef6-ae93-c451a08dc022" />
+
 
 ```text
 BCM GPIO17 = 물리 핀 11
@@ -122,8 +126,6 @@ GPIO17      → 물리 핀 11
 물리 핀 17 → 3.3V 전원
 ```
 
-> 📷 **이미지 삽입:** Raspberry Pi 40핀 GPIO 헤더에서 GPIO17(11번)과 GND(6번)를 표시한 그림
-
 ---
 
 # 4. LED 회로 구성
@@ -144,6 +146,8 @@ LED는 방향이 있는 부품이다.
 ## 4.2 배선 순서
 
 안전한 전류 경로는 다음과 같다.
+
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/15fa3984-7203-414b-86b3-f67876e73459" />
 
 ```text
 GPIO17
@@ -171,7 +175,8 @@ Raspberry Pi 물리 핀 11(GPIO17)
 Raspberry Pi 물리 핀 6(GND)
 ```
 
-> 📷 **실습 사진 삽입:** 실제 Raspberry Pi + Breadboard + LED + 330Ω 저항 배선 사진
+<img width="270" height="346" alt="image" src="https://github.com/user-attachments/assets/85469389-2eeb-4deb-8794-5171d23137cf" />
+
 
 ---
 
@@ -201,6 +206,8 @@ VS Code Remote-SSH로 Raspberry Pi에 접속한 뒤 다음 폴더를 사용하�
 mkdir -p ~/embedded/week03
 cd ~/embedded/week03
 ```
+<img width="500" height="132" alt="image" src="https://github.com/user-attachments/assets/3f11c673-d091-469b-9a3d-d48fe6181353" />
+
 
 현재 위치 확인:
 
@@ -226,28 +233,17 @@ python3 -c "import gpiozero; print('gpiozero import OK')"
 
 실제 확인 결과:
 
+<img width="700" height="184" alt="image" src="https://github.com/user-attachments/assets/2d44ec9f-a98d-4f53-b1bb-b1d189fb3dc3" />
+
+
 ```text
 gpiozero import OK
 ```
 
-강의자료의 다음 명령도 실행하였다.
+다음 명령도 실행하였다.
 
 ```bash
 python3 -c "import gpiozero; print(gpiozero.__version__)"
-```
-
-현재 환경에서는 다음 오류가 발생하였다.
-
-```text
-AttributeError: module 'gpiozero' has no attribute '__version__'
-```
-
-하지만 `gpiozero` 자체의 import는 정상적으로 수행되었기 때문에 실습에는 문제가 없었다.
-
-필요한 경우 다음과 같이 패키지 버전을 확인할 수 있다.
-
-```bash
-python3 -c "from importlib.metadata import version; print(version('gpiozero'))"
 ```
 
 이번 실습에서 사용한 파일은 다음과 같다.
@@ -258,9 +254,6 @@ blink.py
 pwm_led.py
 status_led.py
 ```
-
-> 📷 **캡처 삽입:** VS Code Remote-SSH에서 `/home/allen1026/embedded/week03` 폴더와 터미널이 함께 보이는 화면
-
 ---
 
 # 6. 실습 1 — LED 단일 점등
@@ -306,9 +299,12 @@ LED OFF
 
 ## 6.4 결과
 
+
+https://github.com/user-attachments/assets/05c24ef6-ca5c-4478-b206-05ef38acf60a
+
+
 LED가 **약 2초 동안 켜진 뒤 정상적으로 꺼지는 것**을 확인하였다.
 
-> 🎥 **실습 영상 삽입 — 단일 점등**  
 > `led_on.py` 실행 → LED ON → 2초 후 OFF
 
 ---
@@ -347,8 +343,14 @@ finally
 → LED OFF
 → GPIO 리소스 반환
 ```
+## 7.3 결과
+
+https://github.com/user-attachments/assets/c7532996-3ac2-4519-8118-cb8e1441e2c6
+
 
 `close()`를 사용하면 사용한 GPIO 리소스를 정리할 수 있다.
+
+
 
 ---
 
@@ -414,7 +416,10 @@ OFF  : 1.0초
 
 LED가 일정한 속도로 천천히 5회 점멸하는 것을 확인하였다.
 
-> 🎥 **실습 영상 삽입 — 기본 점멸**  
+ 
+https://github.com/user-attachments/assets/2d6aef49-06ad-454e-ad00-826a9590b733
+
+
 > `1.0초 ON / 1.0초 OFF × 5회`
 
 ---
@@ -462,18 +467,16 @@ python3 blink.py
 
 ## 9.4 결과
 
-기본 점멸과 달리 LED가
+
+https://github.com/user-attachments/assets/2eb87d79-06fe-4103-9ed6-e33de5ff34d9
+
+
 
 ```text
 짧게 켜짐
 → 길게 꺼짐
 → 반복
 ```
-
-하는 것을 확인하였다.
-
-> 🎥 **실습 영상 삽입 — 비대칭 점멸**  
-> `0.2초 ON / 0.8초 OFF × 10회`
 
 ---
 
@@ -535,11 +538,9 @@ Ctrl + C
 | `blink()` | 간단한 코드로 백그라운드 점멸 |
 | `pause()` | 프로그램이 종료되지 않도록 유지 |
 
-> 🎥 **실습 영상 삽입 — blink() 점멸**  
-> `0.2초 ON / 0.8초 OFF` 연속 점멸
-
-> 🎥 **실습 영상 삽입 — 안전 종료**  
-> 실행 중 `Ctrl+C` 입력 → 프로그램 종료 → LED 최종 OFF 확인
+  
+## 10.4 결과
+https://github.com/user-attachments/assets/6e755de6-f990-43cf-bede-0b778dcb4e24
 
 ---
 
@@ -628,8 +629,11 @@ PWM은 실제 아날로그 전압을 출력하는 방식이 아니다.
 
 ## 13.2 Duty Cycle
 
-HIGH 상태가 한 주기에서 차지하는 비율을 **Duty Cycle**이라고 한다.
+HIGH 상태가 한 주기에서 차지하는 비율을 **Duty Cycle**이라고 한다.  
 
+<img width="500" height="323" alt="image" src="https://github.com/user-attachments/assets/b72fc9b0-295c-4714-bbc3-7395d62c2394" />
+
+   
 ```text
 0%   → 항상 LOW
 25%  → 25%만 HIGH
@@ -638,7 +642,6 @@ HIGH 상태가 한 주기에서 차지하는 비율을 **Duty Cycle**이라고 �
 100% → 항상 HIGH
 ```
 
-> 📷 **이미지 삽입:** 강의자료의 0%, 25%, 50%, 75%, 100% PWM 파형
 
 ---
 
@@ -697,6 +700,11 @@ duty=1.00
 
 ## 13.6 결과
 
+
+https://github.com/user-attachments/assets/adf22263-7fa4-422d-9480-6da27fa3616c
+
+
+
 LED 밝기가
 
 ```text
@@ -713,8 +721,6 @@ LED 밝기가
 
 순서로 단계적으로 밝아지는 것을 확인하였다.
 
-> 🎥 **실습 영상 삽입 — PWM 단계 제어**  
-> `0.0 → 0.25 → 0.5 → 0.75 → 1.0` 밝기 변화
 
 ---
 
@@ -823,7 +829,8 @@ finally:
 → 느린 점멸
 ```
 
-> 🎥 **실습 영상 삽입 — 정상 상태**  
+https://github.com/user-attachments/assets/31f83253-4aa8-4e04-a719-94d100b1f812
+
 > `show_ok()` 느린 점멸
 
 ---
@@ -850,7 +857,10 @@ finally:
 → 빠른 점멸
 ```
 
-> 🎥 **실습 영상 삽입 — 경고 상태**  
+
+https://github.com/user-attachments/assets/d57b4242-25fa-414e-9c56-d3a7fcd47794
+
+
 > `show_warning()` 빠른 점멸
 
 ---
@@ -915,204 +925,24 @@ python3 status_led.py
 LED OFF
 ```
 
-> 🎥 **실습 영상 삽입 — 오류 상태**  
+
+https://github.com/user-attachments/assets/e8cf8628-d20f-495e-9b89-f119dea1afc3
+
+
 > `show_error()` 세 번 빠른 점멸 후 긴 휴지
 
 ---
 
-# 16. 실습 결과 한눈에 보기
+---
 
-| 단계 | 파일 | 핵심 동작 |
-| --- | --- | --- |
-| 단일 점등 | `led_on.py` | 2초 ON 후 OFF |
-| 기본 점멸 | `blink.py` | 1.0s / 1.0s × 5 |
-| 비대칭 점멸 | `blink.py` | 0.2s / 0.8s × 10 |
-| 비동기 점멸 | `blink.py` | `blink()` + `pause()` |
-| 경고 패턴 | `blink.py` | 0.1s × 3 + 1.5s 휴지 |
-| PWM | `pwm_led.py` | 밝기 0% → 100% |
-| Pulse | `pwm_led.py` | Fade In / Fade Out |
-| 상태 표시 | `status_led.py` | 정상 / 경고 / 오류 패턴 |
+# 16. 문제 해결
+
+<img width="1052" height="501" alt="image" src="https://github.com/user-attachments/assets/f7defa38-a24c-4252-895c-b0234bd0c250" />
+
 
 ---
 
-# 17. 문제 해결
-
-LED가 켜지지 않을 경우 다음 순서로 확인한다.
-
-```text
-환경
- ↓
-핀
- ↓
-코드
- ↓
-배선
- ↓
-부품
-```
-
-## 17.1 환경
-
-```bash
-hostname
-pwd
-python3 --version
-python3 -c "import gpiozero; print('gpiozero import OK')"
-```
-
-코드가 Raspberry Pi에서 실행되는지 먼저 확인한다.
-
----
-
-## 17.2 핀
-
-```text
-LED(17)
-→ BCM GPIO17
-→ 물리 핀 11
-```
-
-GND 연결도 다시 확인한다.
-
----
-
-## 17.3 코드
-
-가장 단순한 단일 점등 코드부터 다시 실행한다.
-
-```python
-from gpiozero import LED
-from time import sleep
-
-led = LED(17)
-led.on()
-sleep(2)
-led.off()
-led.close()
-```
-
-단일 점등이 정상적으로 동작하면 이후 점멸 코드로 확장한다.
-
----
-
-## 17.4 배선
-
-회로를 다음 순서로 따라가며 확인한다.
-
-```text
-GPIO17
- ↓
-저항
- ↓
-LED
- ↓
-GND
-```
-
-확인 항목:
-
-- LED 극성
-- 저항 직렬 연결
-- 브레드보드 행 연결
-- GPIO17 위치
-- GND 위치
-
----
-
-## 17.5 부품
-
-환경, 핀, 코드, 배선에 문제가 없다면 LED 또는 저항을 다른 부품으로 교체하여 확인한다.
-
----
-
-# 18. GitHub Wiki에 넣을 실습 증거
-
-강의자료에서는 실습 결과를 **회로·코드·동작의 인과관계**로 기록하도록 한다.
-
-## 회로
-
-- [ ] GPIO17과 GND 위치
-- [ ] LED 극성
-- [ ] 330Ω 저항
-- [ ] 실제 배선 사진
-- [ ] 전원 차단 후 배선했다는 점
-
-## 코드
-
-- [ ] 실행한 Python 코드
-- [ ] Python 환경 확인
-- [ ] 점멸 시간
-- [ ] PWM Duty Cycle
-- [ ] `try / finally` 종료 처리
-
-## 실제 동작
-
-- [ ] 단일 점등
-- [ ] 기본 점멸
-- [ ] 비대칭 점멸
-- [ ] `blink()` 점멸
-- [ ] 경고 패턴
-- [ ] PWM 밝기 변화
-- [ ] `pulse()` 효과
-- [ ] 정상 상태 패턴
-- [ ] 경고 상태 패턴
-- [ ] 오류 상태 패턴
-
----
-
-# 19. 실습 영상 삽입 체크
-
-Wiki 작성 시 촬영해 둔 자료를 다음 위치에 삽입한다.
-
-```text
-[실습 영상 1]
-led_on.py
-→ LED 2초 ON / OFF
-
-[실습 영상 2]
-기본 점멸
-→ 1.0s ON / 1.0s OFF × 5
-
-[실습 영상 3]
-비대칭 점멸
-→ 0.2s ON / 0.8s OFF × 10
-
-[실습 영상 4]
-blink()
-→ 연속 점멸
-
-[실습 영상 5]
-Ctrl+C 안전 종료
-→ 최종 LED OFF
-
-[실습 영상 6]
-경고 패턴
-→ 빠른 점멸 3회 + 1.5초 휴지
-
-[실습 영상 7]
-PWM 밝기
-→ 0% → 25% → 50% → 75% → 100%
-
-[실습 영상 8]
-pulse()
-→ Fade In / Fade Out
-
-[실습 영상 9]
-show_ok()
-→ 느린 점멸
-
-[실습 영상 10]
-show_warning()
-→ 빠른 점멸
-
-[실습 영상 11]
-show_error()
-→ 빠른 점멸 3회 + 긴 휴지
-```
-
----
-
-# 20. 최종 정리
+# 17. 최종 정리
 
 이번 실습의 전체 회로는 다음과 같다.
 
