@@ -3,7 +3,7 @@
 > Raspberry Pi 4의 **GPIO17**에 LED를 연결하고, Python의 `gpiozero`를 이용해  
 > **단일 점등 → 반복 점멸 → 비대칭 점멸 → `blink()` → 경고 패턴 → PWM → 상태 표시** 순서로 실습하였다.    
 
-실습에 필요한 추가 이론 학습은 
+실습에 필요한 추가 이론 학습은  [KCL/옴의법칙/저항/KVL](https://github.com/jaewoongyoo/Embedded-system/wiki/4%EC%A3%BC%EC%B0%A8_KCL-%EC%98%B4%EC%9D%98-%EB%B2%95%EC%B9%99-%EC%A0%80%ED%95%AD-(%EC%B6%94%EA%B0%80-%ED%95%99%EC%8A%B5))에 정리되어있다.
 
 ---
 
