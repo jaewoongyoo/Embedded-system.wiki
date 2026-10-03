@@ -150,7 +150,7 @@ LED는 방향이 있는 부품이다.
 안전한 전류 경로는 다음과 같다.         
 
 <p>
-<img width="1001" height="445" alt="image" src="https://github.com/user-attachments/assets/8060fdad-df8f-4989-bce6-0f99f3a8f34c" />
+<img width="500" height="350" alt="image" src="https://github.com/user-attachments/assets/8060fdad-df8f-4989-bce6-0f99f3a8f34c" />
 </p>
 
 
