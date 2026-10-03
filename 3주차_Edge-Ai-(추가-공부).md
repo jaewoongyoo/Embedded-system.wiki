@@ -246,8 +246,6 @@ Multimodal / Agentic AI
 - PoC 및 제품화 검토
 - 산업용 응용 가능
 
-강의자료에서 강조하는 핵심은 다음과 같다.
-
 > **모델은 바꿀 수 있어도 플랫폼은 프로젝트의 성공을 결정한다.**
 
 ---
@@ -343,7 +341,7 @@ FP32 → FP16 → INT8 → INT4
  **12.4 Architecture Optimization**
 처음부터 효율적인 모델 구조를 선택한다.
 
-강의자료 예시:
+**예시:**
 
 - MobileNet
 - YOLO Nano
@@ -392,7 +390,7 @@ Model
 
 # 14. 물리보안 Edge AI 적용의 세대별 발전
 
-강의자료에서는 적용 기술 발전을 4단계로 구분한다.
+적용 기술 발전을 4단계로 구분한다.
 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/e4fb2f25-b32a-4314-b489-f17b5140a4c3" />
 
@@ -507,9 +505,6 @@ Natural Language Response
 # 16. On-Device VLM 구현
 
 모든 영상 Frame을 VLM으로 처리하면 연산량이 매우 커질 수 있다.
-
-강의자료에서는 다음과 같은 구조를 제시한다.
-
 ```text
 Camera
    ↓
@@ -722,7 +717,7 @@ Physical AI
 
 # 24. 최종 정리 및 고찰
 
-이번 강의를 통해 Edge AI는 단순히 Cloud AI를 작은 장치에서 실행하는 개념이 아니라, **데이터가 발생하는 현장 가까이에서 필요한 AI를 안정적으로 실행하기 위한 전체 시스템 구조**라는 점을 이해할 수 있었다.
+이번 학를 통해 Edge AI는 단순히 Cloud AI를 작은 장치에서 실행하는 개념이 아니라, **데이터가 발생하는 현장 가까이에서 필요한 AI를 안정적으로 실행하기 위한 전체 시스템 구조**라는 점을 이해할 수 있었다.
 
 Edge 환경에서는 제한된 전력과 Memory 안에서 실시간으로 AI를 실행해야 하므로 Hardware, Runtime, AI Model, 경량화 방식, SDK 생태계를 함께 고려해야 한다.
 
