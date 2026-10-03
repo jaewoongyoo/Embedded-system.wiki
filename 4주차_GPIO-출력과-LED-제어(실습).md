@@ -583,6 +583,9 @@ finally:
 
 ## 11.3 결과
 
+https://github.com/user-attachments/assets/a97d6940-bfd1-4f82-94bb-c479f3429b93
+
+
 LED가 **세 번 빠르게 점멸한 뒤 긴 시간 동안 꺼져 있는 패턴**으로 동작하였다.
 
 ---
@@ -720,7 +723,6 @@ LED 밝기가
 
 
 ---
-
 # 14. 실습 8 — pulse() 밝기 변화
 
 `PWMLED`의 `pulse()`를 이용하면 LED가 서서히 밝아졌다가 다시 어두워지는 효과를 만들 수 있다.
@@ -746,11 +748,12 @@ LED 어두움
 반복
 ```
 
-> 🎥 **실습 영상 삽입 — PWM pulse()**  
-> LED가 서서히 밝아졌다가 어두워지는 동작
+https://github.com/user-attachments/assets/51e7c8a6-56e4-4165-b10d-a36a166a4305
+
+
+
 
 ---
-
 # 15. 실습 9 — LED 상태 패턴
 
 LED의 점멸 패턴을 시스템의 상태와 연결하였다.
