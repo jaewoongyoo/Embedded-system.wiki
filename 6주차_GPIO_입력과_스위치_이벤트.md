@@ -26,6 +26,11 @@
 | LED 출력 | GPIO18 | 12 |
 | GND | GND | 6 |
 
+* 추가 자료 : 임베디드에서 주로 사용하는 센서에 대한 정보     
+
+[임베디드_센서_8종.pptx.pdf](https://github.com/user-attachments/files/33595720/_._8.pptx.pdf)
+
+
 ---
 
 ## 2. GPIO 입력과 출력
