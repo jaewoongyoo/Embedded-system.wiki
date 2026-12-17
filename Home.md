@@ -25,8 +25,8 @@
 
 ## 🚀 기말 프로젝트
 
-- [[8,9주차_기말 프로젝트 기획서](https://github.com/jaewoongyoo/Embedded-system/wiki/8,9%EC%A3%BC%EC%B0%A8_%EA%B8%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C-(%EC%9C%A0%EC%9E%AC%EC%9B%85,-%EC%A1%B0%EC%83%81%ED%98%84))]]
+- [[8,9주차_기말 프로젝트 기획서](https://github.com/jaewoongyoo/Embedded-system/wiki/8,9%EC%A3%BC%EC%B0%A8_%EA%B8%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C-(%EC%9C%A0%EC%9E%AC%EC%9B%85,-%EC%A1%B0%EC%83%81%ED%98%84))]
 - [[기말 프로젝트 현황 보고서]]
-- [[기말 프로젝트 최종 보고서 - 유재웅 조상현](https://github.com/jaewoongyoo/Embedded-system/wiki/%EA%B8%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B5%9C%EC%A2%85-%EB%B3%B4%EA%B3%A0%EC%84%9C-%E2%80%90-%EC%9C%A0%EC%9E%AC%EC%9B%85-%EC%A1%B0%EC%83%81%ED%98%84)]]
+- [[기말 프로젝트 최종 보고서 - 유재웅 조상현](https://github.com/jaewoongyoo/Embedded-system/wiki/%EA%B8%B0%EB%A7%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B5%9C%EC%A2%85-%EB%B3%B4%EA%B3%A0%EC%84%9C-%E2%80%90-%EC%9C%A0%EC%9E%AC%EC%9B%85-%EC%A1%B0%EC%83%81%ED%98%84)]
 
 ---
